@@ -1,26 +1,46 @@
 # MP5 Enhanced
 
-SPT 5.0.0 · v2.0.2 · client and server
+**SPT 5.0.0** · **Mod 2.0.2** · **Client + server** · **English / Русский**
 
-This mod adds 11 individual parts for the HK MP5 family to Peacekeeper at loyalty level 2. The MP5K gains muzzle attachment support and additional stock options. Item descriptions are provided in English and Russian.
+Build a suppressed MP5K, pair a full-size MP5 with an integrated flashlight, or add a foregrip to the MP5SD. Peacekeeper sells all **11 parts individually at loyalty level 2**. The weapons in these screenshots are example builds.
 
-| Platform | Parts |
+![In-game view of a suppressed MP5K with a triangular stock, low-profile optic mount and vertical foregrip](docs/screenshots/mp5k.webp)
+
+## Parts by platform
+
+| Platform | New parts |
 | --- | --- |
-| MP5K | HK and B&T stocks, 1913 adapter, B&T BT-21573, Midwest MI-SP89M and HKP VFG handguards, low-profile micro optic mount |
-| MP5 | SureFire 328LMF with an integrated light and black UTG PRO Extended M-LOK handguard |
-| MP5SD | B&T Tri-Rail with a foregrip slot below and tactical slots on both sides |
-| MP5 family | HKP-40 straight 9×19 magazine |
+| MP5K | HK and B&T BT-20151-2-US stocks, 1913 adapter, B&T BT-21573, Midwest MI-SP89M and HKP VFG handguards, low-profile micro optic mount |
+| MP5 | Black UTG PRO Extended M-LOK and SureFire 328LMF handguards |
+| MP5SD | B&T Tri-Rail handguard with two side slots for tactical devices and a bottom slot for a foregrip |
+| MP5, MP5K and MP5SD | HKP-40 straight 40-round magazine for 9×19 ammunition |
 
-The internal plugin ID and installation folders retain the MP5K identifier to keep upgrades compatible.
+The MP5K also gains a muzzle slot and accepts the standard A2 and A3 stocks. The new stocks do not add a folding animation.
+
+## Two ways to set up the MP5
+
+### UTG PRO Extended
+
+![In-game MP5 with the extended UTG handguard, straight HKP-40 magazine and suppressor](docs/screenshots/mp5-utg.webp)
+
+The black UTG handguard has seven slots. Remove the separate receiver optic mount first, then attach the optic directly to the top rail. The straight magazine shown here is sold separately as **HKP-40**.
+
+### SureFire 328LMF
+
+![In-game MP5 with a fixed stock and a SureFire 328LMF handguard with its light below the muzzle](docs/screenshots/mp5-surefire.webp)
+
+The light is built into the handguard. Use the game's tactical device toggle to switch it on or off. No separate light or mounting adapter is required.
 
 ## Install
 
 1. Close the game and server. Back up your profile.
-2. If upgrading from a test build, move both old Denmarino.MP5K folders outside the game directory.
-3. Extract the full release ZIP into the SPT 5.0.0 folder containing EscapeFromTarkov.exe. Both BepInEx and SPT_Runtime should merge with existing directories.
-4. Start the server and game. Check Peacekeeper LL2 for the individual parts.
+2. If upgrading, move both old `Denmarino.MP5K` folders outside SPT.
+3. Extract the full release ZIP into the SPT folder containing `EscapeFromTarkov.exe`. Allow `BepInEx` and `SPT_Runtime` to merge with the existing directories.
+4. Start the server and game. Open Peacekeeper at loyalty level 2 and look for the individual parts.
 
-Use the game's tactical device toggle for the 328LMF. Its lamp is built in. Remove the separate receiver optic mount before installing the UTG and attach the optic to the handguard. The two stock models do not introduce a folding animation. No other third-party mods are required. Fika support is unverified.
+The **MP5K** folder names and internal plugin ID are intentional. They keep the updated name compatible with previous installations. GitHub's automatic source archives do not contain the game-ready bundles or compiled plugins.
+
+No other third-party mods are required. Fika support is unverified. Mods that replace the same attachment slots or trader offers may conflict.
 
 ## Removing the mod
 
