@@ -1,0 +1,14 @@
+using System;
+using System.Collections.Generic;
+using System.Reflection;
+class MonoBehaviour { protected MonoBehaviour(IntPtr ptr){}  public Transform transform=new(); }
+record struct Vector3(float x,float y,float z) {
+ public static Vector3 operator +(Vector3 a, Vector3 b)=>new(a.x+b.x,a.y+b.y,a.z+b.z);
+}
+class Transform {
+ public Vector3 localPosition=new(0,.0275367f,-.1300373f),localScale=new(1,1,1);
+ public string name=""; public List<Transform> kids=new();
+ public int childCount=>kids.Count;
+ public Transform GetChild(int index)=>kids[index];
+ public bool Find(string n)=>kids.Exists(o=>o.name==n);
+}

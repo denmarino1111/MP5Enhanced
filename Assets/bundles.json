@@ -1,0 +1,70 @@
+{
+  "manifest": [
+    {
+      "key": "dm_mp5k_classic.bundle",
+      "dependencyKeys": [
+        "assets/content/items/mods/stocks/stock_mp5k_hk_kurtz_end_cap.bundle"
+      ]
+    },
+    {
+      "key": "dm_mp5k_bt21573.bundle",
+      "dependencyKeys": [
+        "assets/content/items/mods/handguards/handguard_mp5_bt_tl_99_3x_nar.bundle"
+      ]
+    },
+    {
+      "key": "dm_mp5k_mi_sp89m.bundle",
+      "dependencyKeys": [
+        "assets/content/items/mods/handguards/handguard_mp5_bt_tl_99_3x_nar.bundle"
+      ]
+    },
+    {
+      "key": "dm_mp5k_bt20151.bundle",
+      "dependencyKeys": [
+        "assets/content/items/mods/stocks/stock_mp5k_hk_kurtz_end_cap.bundle"
+      ]
+    },
+    {
+      "key": "dm_mp5k_picatinny.bundle",
+      "dependencyKeys": [
+        "assets/content/items/mods/stocks/stock_mp5k_hk_kurtz_end_cap.bundle"
+      ]
+    },
+    {
+      "key": "dm_mp5k_kmlok.bundle",
+      "dependencyKeys": [
+        "assets/content/items/mods/handguards/handguard_mp5k_hk_kurtz_grip_std.bundle"
+      ]
+    },
+    {
+      "key": "dm_mp5k_micro.bundle",
+      "dependencyKeys": [
+        "assets/content/items/mods/mounts/mount_hk_mfi_universal.bundle"
+      ]
+    },
+    {
+      "key": "dm_mp5_hkp40.bundle",
+      "dependencyKeys": [
+        "assets/content/items/mods/magazines/mag_mp5_hk_std_curved_9x19_30.bundle"
+      ]
+    },
+    {
+      "key": "dm_mp5_sf328lmf.bundle",
+      "dependencyKeys": [
+        "assets/content/items/mods/handguards/handguard_mp5_bt_tl_99_3x_nar.bundle"
+      ]
+    },
+    {
+      "key": "dm_mp5sd_bt_trirail.bundle",
+      "dependencyKeys": [
+        "assets/content/items/mods/handguards/handguard_mp5_bt_tl_99_3x_nar.bundle"
+      ]
+    },
+    {
+      "key": "dm_mp5_utg_ext.bundle",
+      "dependencyKeys": [
+        "assets/content/items/mods/handguards/handguard_mp5_bt_tl_99_3x_nar.bundle"
+      ]
+    }
+  ]
+}

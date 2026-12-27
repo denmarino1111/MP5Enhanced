@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <ImplicitUsings>disable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Server/Denmarino.MP5K.Server.csproj" />
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <None Include="../Assets/bundles/*.bundle" Link="bundles/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../Assets/bundles.json" Link="bundles.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

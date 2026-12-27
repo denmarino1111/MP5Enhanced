@@ -1,0 +1,41 @@
+class Test
+{
+    static void Main()
+    {
+        var anchor = new StockAnchor(IntPtr.Zero);
+        var node = anchor.transform;
+        var pos = node.localPosition;
+        var scale = node.localScale = new Vector3(1.001f, 0.999f, 1.002f);
+        void Call(string m) => typeof(StockAnchor).GetMethod(m,BindingFlags.Instance | BindingFlags.NonPublic).Invoke(anchor,null);
+        void Check(int type)
+        {
+            var offset = type==3 ? new Vector3(0,.00022f,.01035f) : new Vector3(0,0,type==2 ? .0093f : 0);
+            var expected = new Vector3(scale.x*(type==3 ? 1.065f : type==2 ? 1.025f : 1),scale.y,scale.z*(type==3 ? 1.035f : 1));
+            if (node.localScale!=expected || node.localPosition!=pos+offset) throw new Exception("Unexpected transform: "+type);
+        }
+        void Swap(Transform t,int type)
+        {
+            node.kids.Clear();
+            Call("OnTransformChildrenChanged"); Check(0);
+            node.kids.Add(t);
+            Call("OnTransformChildrenChanged"); Check(type);
+            Call("OnEnable"); Check(type);
+        }
+        Call("Awake"); Call("OnEnable"); Check(0);
+        for(int i=0;i<100;i++)
+        {
+            Swap(new Transform{name="stock_mp5_hk_a3_std(Clone)"},3);
+            Swap(new Transform{name="stock_mp5_hk_a2_std(Clone)"},2);
+            Swap(new Transform{name="stock_mp5_hk_a3_std"},3);
+            foreach(var name in new[]{"stock_mp5k_hk_kurtz_end_cap","dm_mp5k_classic","dm_mp5k_bt20151","dm_mp5k_bt20151(Clone)","dm_mp5k_picatinny(Clone)","stock_mp5_hk_a3_std_other"})
+                Swap(new Transform{name=name},0);
+            foreach(var id in new[]{2,3})
+            {
+                var pooled=new Transform{name="Pooled"};
+                pooled.kids.Add(new Transform{name=$"stock_mp5_hk_a{id}_std_LOD{i%2}"});
+                Swap(pooled,id);
+            }
+        }
+        Console.WriteLine("PASS 100 cycles, A2/A3, pooled LOD0/1, End Cap, Classic, BT-20151, MP5K 1913, unrelated, empty and re-enable");
+    }
+}
