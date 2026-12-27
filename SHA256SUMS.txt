@@ -1,2 +1,2 @@
 48c9754aa101c8024a9cecda4e722603fffc90d66413236c921f7d54856b2b93  Client/bin/Release/net10.0/Denmarino.MP5K.Client.dll
-934dee5e08d7b7e247e5a64c41500a72ee41adc11f3cdeb401c08aceb879dcf7  Server/bin/Release/net10.0/Denmarino.MP5K.Server.dll
+3e68efc094d0a74cb9851c6c6e796b0cf7d1ee87ad712329d41437a93e635093  Server/bin/Release/net10.0/Denmarino.MP5K.Server.dll

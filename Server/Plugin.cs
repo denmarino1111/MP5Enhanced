@@ -34,7 +34,7 @@ public sealed class Metadata : IModMetadata
     public List<string>? Incompatibilities { get; init; }
     public Dictionary<string, Range>? ModDependencies { get; init; }
     public string? Url { get; init; }
-    public string License { get; init; } = "All rights reserved";
+    public string License { get; init; } = "MIT";
 }
 
 [Injectable(InjectionType.Singleton, OnLoadOrder.Preload)]

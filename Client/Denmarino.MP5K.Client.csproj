@@ -6,6 +6,7 @@
     <AssemblyName>Denmarino.MP5K.Client</AssemblyName>
     <Version>2.0.2</Version>
     <Authors>Denmarino</Authors>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <Deterministic>true</Deterministic>
     <DebugType>none</DebugType>
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>

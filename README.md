@@ -79,6 +79,10 @@ python3 Integration/negative.py dotnet Integration/bin/Release/net10.0 "$DB"
 
 The client tests simulate Unity object lifecycles. The integration suite uses SPT item services and a subset of the database. Test in a clean game installation before publishing. Report the exact game and mod versions and any relevant error lines, with personal information removed.
 
-## Credits
+## License and credits
 
-Development included AI assistance for implementation, porting, testing and documentation. See LICENSE and THIRD_PARTY.md for scope and asset provenance.
+The [MIT License](LICENSE) covers the MP5 Enhanced code, tests, build scripts and accompanying software documentation. Copyright (c) 2026 Denmarino.
+
+The MIT grant excludes the game assets, Unity bundles, screenshots and artwork. Denmarino reserves all rights to the original models and textures. See [THIRD_PARTY.md](THIRD_PARTY.md) for asset origins and scope.
+
+Development included AI assistance for implementation, porting, testing and documentation.

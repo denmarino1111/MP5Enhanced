@@ -25,7 +25,7 @@ static class Verify
     {
         var metadata = new Metadata();
         Check(metadata.ModGuid == "com.denmarino.mp5k" && metadata.Author == "Denmarino" && metadata.Name == "MP5Enhanced", "Forge server identity");
-        Check(metadata.Version.ToString() == "2.0.2" && metadata.License == "All rights reserved", "Release version and license");
+        Check(metadata.Version.ToString() == "2.0.2" && metadata.License == "MIT", "Release version and license");
         Check(metadata.SptVersion.IsSatisfied(new SemanticVersioning.Version("5.0.0")), "SPT 5.0.0");
         using var json = JsonDocument.Parse(File.ReadAllBytes(args[0]));
         var input = json.RootElement;
